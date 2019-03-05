@@ -1,4 +1,7 @@
+One Android library for "H5P.Question"(web javascript library https://github.com/h5p/h5p-question) so that it can be uploaded to jCenter https://bintray.com/
+
 One Android library for "H5P.MultiChoice"(web javascript library https://github.com/h5p/h5p-multi-choice) so that it can be uploaded to jCenter https://bintray.com/
+
 Another Android library for "H5P.TrueFalse"(web javascript library https://github.com/h5p/h5p-true-false) so that it can be uploaded to jCenter
 
 
@@ -10,6 +13,34 @@ something like
 MultiChoice question = new MultiChoice(context, multiQuestionJSON);
 
 TrueFalse question = new TrueFalse(context, truefalseQuestionJSON);
+## functions that are common between https://github.com/h5p/h5p-multi-choice/blob/master/js/multichoice.js and https://github.com/h5p/h5p-true-false/blob/master/scripts/h5p-true-false.js
+checkAnswer
+
+getTitle
+
+getScore
+
+### getAnswerGiven https://github.com/h5p/h5p-multi-choice/blob/master/js/multichoice.js#L1087
+/**
+   * Check if user has given an answer.
+   *
+   * @param {boolean} [ignoreCheck] Ignore returning true from pressing "check-answer" button.
+   * @return {boolean} True if answer is given
+   */
+### getMaxScore  https://github.com/h5p/h5p-true-false/blob/master/scripts/h5p-true-false.js#L377
+/**
+     * Used for contracts.
+     * Checks the maximum score for this task.
+     *
+     * @method getMaxScore
+     * @public
+     * @returns {Number} The maximum score.
+     */
+
+# Web javascript library
+https://github.com/h5p/h5p-multi-choice/blob/master/js/multichoice.js
+## Events provided:
+h5pQuestionAnswered: Triggered when a question has been answered.
 
 # multiQuestionJSON
 ```json
